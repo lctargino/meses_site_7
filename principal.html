@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Netflix</title>
+    <link rel="shortcut icon" href="img/Logo-site.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="script.js" defer></script>
+</head>
+
+<body>
+
+<!--TOPO DA PAGINA, CABEÇARIO CONTENDO: LOGO/INICIO/SÉRIES/FILMES/(MINHA LISTA - APENAS NO PC) E TODOS OS LINKS REDIRECIONANDO PARA A PÁGINA PRINCIPAL-->
+
+    <header class="cabecario">
+        <ul class="cabecario__lista">
+            <li><img src="img/Nlogo.png" alt="Netflix logo" class="nlogo"><img src="img/Netflix_logo.png" alt="Netflix logo" class="cabecario__item container__logo sumir__mobile"></li>
+            <li class="cabecario__item"><a href="principal.html" class="cabecario__link">Início</a></li>
+            <li class="cabecario__item"><a href="principal.html" class="cabecario__link">Séries</a></li>
+            <li class="cabecario__item"><a href="principal.html" class="cabecario__link">Filmes</a></li>
+            <li class="cabecario__item mobile__sumir"><a href="amor_para_ana_vitoria.html" class="cabecario__link">Especial</a></li>
+        </ul>
+    </header>
+
+<!--FILME EM EXIBIÇÃO COM UMA BACKGROUND DO FILME(NO CELULAR É OUTRO BACKGROUND) JUNTO COM UM BOTÃO PARA ASSISTIR E UM PARA (MAIS INFORMAÇÕES - NÃO ESTÁ FUNCIONANDO, FUTURAMENTE ESTARÁ)-->
+
+    <section class="container__background">
+        <img src="img/Titulo.png" alt="Titulo" class="container__titulo">
+        <p class="container__texto__mobile">O filme de romance aclamado pela<br> crítica, com recordes de venda em<br> bilheteria, considerado uns dos<br> melhores filmes de romance.</p>
+        <p class="container__texto mobile__sumir">Acompanhe nesse filme a hístoria de dois jovens<br> em todos seus momentos juntos. Nesse filme<br> temos a participação de Ana Vitoria e Lucas.</p>
+        <div class="container__botao">
+            <a href="filme5.html" class="botao__assistir"><img src="img/Play.png" class="play">Assistir</a> 
+            <button class="botao__assistir info"><img src="img/info.png" class="play"><p class="mais__info">Mais Informações</p></button>    
+        </div>
+    </section>
+
+<!--SEÇÃO CONTENDO FILMES DO ASSISTIR NOVAMENTE(OS FILMES SÃO COLOCADOS MANUALMENTE)-->
+
+    <section class="container">
+        <p class="container__texto">Assistir novamente</p>
+        <ul class="container__lista">
+            
+            <li class="container__video">
+                <a href="filme1.html">
+                    <img src="img/video1.png" alt="Video" class="cropped">
+                    <div class="desc">Dois Malucos Na Piscina</div>
+                </a>
+            </li>
+
+            <li class="container__video">
+                <a href="filme2.html">
+                    <img src="img/video2.png" alt="Video" class="cropped">
+                    <div class="desc">Massagem Mortal</div>
+                </a>
+            </li>
+
+            <li class="container__video">
+                <a href="filme3.html">
+                    <img src="img/video3.png" alt="Video" class="cropped">
+                    <div class="desc">O Prisioneiro e a Linda</div>
+                </a>
+            </li>
+
+            <li class="container__video">
+                <a href="filme4.html">
+                    <img src="img/video4.png" alt="Video" class="cropped">
+                    <div class="desc">Clube do Beijo</div>
+                </a>
+            </li>
+        </ul>
+    </section>
+
+<!--SEÇÃO CONTENDO FILMES DA MINHA LISTA(OS FILMES SÃO COLOCADOS MANUALMENTE)-->
+
+    <section class="container">
+        <p class="container__texto">Minha Lista</p>
+        <ul class="container__lista">
+
+            <li class="container__video">
+                <a href="filme5.html">
+                    <img src="img/video5.png" alt="Video" class="cropped">
+                    <div class="desc">The First Love</div>
+                </a>
+            </li>
+
+            <li class="container__video">
+                <a href="filme4.html">
+                    <img src="img/video4.png" alt="Video" class="cropped">
+                    <div class="desc">Clube do Beijo</div>
+                </a>
+            </li>
+
+            <li class="container__video">
+                <a href="filme2.html">
+                    <img src="img/video2.png" alt="Video" class="cropped">
+                    <div class="desc">Massagem Mortal</div>
+                </a>
+            </li>
+
+        </ul>
+    </section>
+
+<!--SEÇÃO CONTENDO TODOS OS FILMES(OS FILMES SÃO COLOCADOS MANUALMENTE)-->
+
+    <section class="container">
+        <p class="container__texto">Todos os filmes</p>
+
+        <div id="carrosel">
+        <button type="button" id="btnleft"><img src="img/Carrosel-setae.png" alt="seta" class="botao__seta"></button>
+        <button type="button" id="btnright"><img src="img/Carrosel-setad.png" alt="seta" class="botao__seta"></button>
+
+        <div class="container__lista" id="container">
+
+            <div class="container__video carrossel_item">
+                <a href="filme1.html">
+                    <img src="img/video1.png" alt="Video" class="cropped">
+                    <div class="desc">Dois Malucos Na Piscina</div>
+                </a>
+            </div>
+
+            <div class="container__video carrossel_item">
+                <a href="filme2.html">
+                    <img src="img/video2.png" alt="Video" class="cropped">
+                    <div class="desc">Massagem mortal</div>
+                </a>
+            </div>
+
+            <div class="container__video carrossel_item">
+                <a href="filme3.html">
+                    <img src="img/video3.png" alt="Video" class="cropped">
+                    <div class="desc">O Prisioneiro e a Linda</div>
+                </a>
+            </div>
+
+            <div class="container__video carrossel_item">
+                <a href="filme4.html">
+                    <img src="img/video4.png" alt="Video" class="cropped">
+                    <div class="desc">Clube do Beijo</div>
+                </a>
+            </div>
+
+            <div class="container__video carrossel_item">
+                <a href="filme5.html">
+                    <img src="img/video5.png" alt="Video" class="cropped">
+                    <div class="desc">The First Love</div>
+                </a>
+            </div>
+
+            <div class="container__video carrossel_item">
+                <a href="filme4.html">
+                    <img src="img/video4.png" alt="Video" class="cropped">
+                    <div class="desc">Clube do Beijo</div>
+                </a>
+            </div>
+        
+            <div id="limitador">limitador</div>
+        </div>
+        </div>
+
+    </section>
+
+<!--RODAPE DA PAGINA-->
+
+<footer class="rodape">
+  <h2 class="rodape__texto">Eu Te Amo Demais Ana Vitória</h2> 
+  <div class="hearts"></div> <!-- container para os corações -->
+</footer>
+
+<style>
+  .rodape {
+    position: relative;       /* permite colocar os corações dentro */
+    overflow: hidden;         /* impede corações de saírem do rodapé */
+    background: #111;         /* cor de fundo do rodapé */
+    text-align: center;
+    padding: 15px 0;
+    color: white;
+    font-size: 20px;
+  }
+
+  .hearts {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none; /* corações não atrapalham cliques */
+  }
+
+  .heart {
+    position: absolute;
+    top: 0; /* nasce no topo do rodapé */
+    color: red;
+    animation: fall 4s linear forwards;
+    opacity: 0.8;
+  }
+
+  /* animação da queda dos corações */
+  @keyframes fall {
+    0% {
+      transform: translateY(0) scale(1); /* começa no topo */
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(80px) scale(1.3); /* desce 80px dentro do rodapé */
+      opacity: 0;
+    }
+  }
+</style>
+
+<script>
+  const heartsContainer = document.querySelector('.hearts');
+
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+    heart.textContent = '❤️';
+
+    // posição horizontal aleatória
+    heart.style.left = Math.random() * 100 + '%';
+
+    // tamanho aleatório
+    const size = Math.random() * 15 + 15; // 15 a 30px
+    heart.style.fontSize = size + 'px';
+
+    heartsContainer.appendChild(heart);
+
+    // remover após animação
+    setTimeout(() => heart.remove(), 4000);
+  }
+
+  // cria um coração novo a cada 300ms
+  setInterval(createHeart, 300);
+</script>
